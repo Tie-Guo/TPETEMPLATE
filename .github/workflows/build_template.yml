@@ -1,4 +1,4 @@
-name: Build Godot Android Template
+name: Build Godot Android Template Stable
 
 on:
   workflow_dispatch:
